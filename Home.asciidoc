@@ -1,11 +1,18 @@
-# Welcome to the calotteryhelper!
+# Welcome to CA Lottery Helper!
+This Application was designed and created personally by me (Tuon Can) to save me time from manually checking my lottery tickets. After some success, I've decided to list it to Google Play so you all can benefit from it.
 
-**PRIVACY POLICY**
+I started working on the Application roughly around September 2014 (this is when I know nothing about creating an Android Application). With many endless hours reading the web and other people sample code, I start brainstorming my design and was able to get this project going.
+
+Since my initial goal of this Application was to help myself, I have no plan to insert anything inside the Application to harm or collect any information about you. You can be sure of that!
+
+The basic design of the Application is to allow the user to enter their lottery number into the database. The Application then goes online and retrieves the actual draw results data. It then compares the two data and determine if your entered lottery numbers win or not.  
+
+Anyhow, below is my stab at providing the Application Privacy Policy as required by Google Play:
 
 This privacy policy governs your use of the software application CA Lottery Helper (“Application”) for mobile devices that was created by Tuon Can.
 
 
-**Does the user required to provided any information to use this Application?** No
+**Does the user required to provided any personal information to use this Application?** No
 
 
 **Does the Application automatically collected information** No
