@@ -5,29 +5,16 @@
 This privacy policy governs your use of the software application CA Lottery Helper (“Application”) for mobile devices that was created by Tuon Can.
 
 
-**What information does the Application obtain and how is it used?**
-
-This section is designed to inform Users of the types of data that the app obtains and how that information is used. You'll find several types of data that are often obtained by apps, but you should provide Users with a clear, illustrative list of the most important data points obtained by your app.
+**Does the user required to provided any information to use this Application?** No
 
 
-**User Provided Information**
-
-User is not required to provide any information to use this application.
-
-
-**Does the Application automatically collected information**
-
-No
+**Does the Application automatically collected information** No
  
 
-**Does the Application collect precise real time location information of the device?**
-
-No
+**Does the Application collect precise real time location information of the device?** No
 
 
-**Do third parties see and/or have access to information obtained by the Application?**
-
-No
+**Do third parties see and/or have access to information obtained by the Application?** No
 
 
 **What are my opt-out rights?**
