@@ -13,7 +13,7 @@ This privacy policy governs your use of the software application XX Lottery Mate
 
 **Does the user required to provided any personal information to use this Application?** No
 
-**Does the Application automatically collected information** No
+**Does the Application automatically collected information?** No
  
 **Does the Application collect precise real time location information of the device?** No
 
