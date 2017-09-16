@@ -1,4 +1,4 @@
-# Welcome to Lottery Mate!
+# Welcome to XX Lottery Mate!
 This Application was designed and created by me (Tuon Can) to save myself from manually checking my purchased lottery tickets. After some success, I've decided to list it on Google Play so you all can benefit from it.
 
 I started working on this Application roughly around September 2014 (this is when I know nothing about creating an Android Application). With many endless hours browsing the web and reading other people sample code, I start brainstorming my design and was able to get this project going.
